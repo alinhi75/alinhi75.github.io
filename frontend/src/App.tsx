@@ -197,6 +197,7 @@ export default function App() {
           </div>
           <div className="contact-links">
             <a href="mailto:alinoohi11@gmail.com">Email</a>
+            <a href="tel:+31615718806">Phone: +31 6 15718806</a>
             <a href="https://github.com/alinhi75" target="_blank" rel="noreferrer">GitHub</a>
             <a href="https://linkedin.com/in/ali-noohi" target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
@@ -219,6 +220,14 @@ export default function App() {
                 </div>
               </a>
               
+              <a href="tel:+31615718806" className="contact-option">
+                <span className="contact-icon">☎</span>
+                <div>
+                  <p className="contact-label">Phone</p>
+                  <p className="contact-value">+31 6 15718806</p>
+                </div>
+              </a>
+
               <a href="https://github.com/alinhi75" target="_blank" rel="noreferrer" className="contact-option">
                 <span className="contact-icon">⚙</span>
                 <div>
