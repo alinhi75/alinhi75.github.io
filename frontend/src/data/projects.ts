@@ -128,11 +128,11 @@ export const experience = [
     icon: '/images/POLITO2.png'
   },
   {
-    role: 'Backend Developer - Internship',
-    company: 'VSABT Co.',
+    role: 'Backend Developer Intern | Laravel, PHP, and API Design',
+    company: 'VSABT',
     period: 'Aug 2024 - Dec 2024',
     location: 'Remote - Edinburgh, United Kingdom',
-    summary: 'Developed server-side features with Laravel and PHP, designing RESTful APIs that integrated with the front-end and working with the team to find and fix performance bottlenecks and optimise database interactions.',
+    summary: 'Built REST APIs and server-side features in Laravel/PHP for integration with the front end. Worked on database query optimisation and code performance with the development team.',
     icon: '/images/VSABT.png'
   }
 ]
