@@ -76,6 +76,16 @@ img {
   color: #04121c;
   font-weight: 800;
   text-decoration: none;
+  overflow: hidden;
+  padding: 2px;
+}
+
+.brand img {
+  width: 100%;
+  height: 100%;
+  border-radius: 999px;
+  object-fit: cover;
+  display: block;
 }
 
 .topbar nav {

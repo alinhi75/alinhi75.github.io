@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 import { experience, highlights, projects, skillGroups, skills } from './data/projects'
 import profilePhoto from './data/alinhi75-profile.jpg'
+import avatarPhoto from './data/avatar.jpg'
 
 const cvUrl = new URL('./data/AliNoohi_CV.pdf', import.meta.url).href
 
@@ -9,7 +10,7 @@ export default function App() {
   return (
     <div className="page-shell">
       <header className="topbar">
-        <a className="brand" href="#hero">AN</a>
+        <a className="brand" href="#hero" aria-label="Ali Noohi - back to top"><img src={avatarPhoto} alt="Ali Noohi" /></a>
         <nav>
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
