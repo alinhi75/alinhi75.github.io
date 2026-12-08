@@ -1,34 +1,34 @@
 export const projects = [
   {
-    title: 'PlusYar Backend Infrastructure',
-    category: 'Production System',
-    description: 'Scaled APIs and backend services for a social events platform using Node.js, TypeScript, PostgreSQL, and Docker.',
+    title: 'PlusYar Social Events App',
+    category: 'Production System - Full Stack & Mobile',
+    description: 'Social events and communities app with events, tickets, group chat and communities. I worked across the NestJS/GraphQL backend and the TypeScript/React Native app, from features to App Store and Google Play releases.',
     link: 'https://apps.apple.com/it/app/plusyar/id6642698821?l=en-GB',
     ctaLabel: 'View in App Store',
     icon: '/images/image.png'
   },
   {
-    title: 'Menu&U Restaurant CRM',
-    category: 'Production System',
-    description: 'Digital ordering and restaurant management platform. Real-time order processing, menu customization, payment integration, fiscal compliance, and analytics for restaurants.',
+    title: 'ISCC Tech CRM',
+    category: 'Production System - Backend',
+    description: 'Credit-management CRM built by BlueBeeTech for ISCC Fintech, covering customer files, complaints and legal cases. I worked on the Django backend: models, migrations, DRF serializers, business logic, bug fixes and new features on real client data.',
+    link: 'https://isccfintech.it/',
+    ctaLabel: 'Visit ISCC Fintech',
+    icon: '/images/iscc.svg'
+  },
+  {
+    title: 'menu&U',
+    category: 'Production System - Backend',
+    description: 'Restaurant SaaS for QR ordering and bookings. At BlueBeeTech I built and maintained Django backend functions and REST APIs for the platform.',
     link: 'https://menuandu.com/',
     ctaLabel: 'Visit Platform',
     icon: '/images/menuandu.svg'
   },
   {
-    title: 'ISCC Fintech',
-    category: 'Production System',
-    description: 'Fintech platform for blockchain and cryptocurrency integration. Secure transaction processing, wallet management, and financial operations built with modern backend architecture.',
-    link: 'https://isccfintech.it/',
-    ctaLabel: 'Learn More',
-    icon: '/images/iscc.svg'
-  },
-  {
-    title: 'Railway Open Data Research',
-    category: 'Educational - Master Degree Thesis',
-    description: 'Research prototype for making railway open data more accessible and usable for citizens. Focused on data processing, API design, and practical applications of open data.',
+    title: 'Railway Open Data Web App',
+    category: "Master's Thesis Project",
+    description: 'Citizen-facing web app built on an open-source Italian railway data scraper. FastAPI backend with about 25 endpoints for delays, train counts, stations and routes, plus a React and Leaflet frontend with maps, region filters and charts. Station data cleaned and geocoded with OpenStreetMap. Containerised with Docker and Nginx; GitHub Actions publishes multi-arch images to Docker Hub (v1.0, March 2026).',
     link: 'https://github.com/alinhi75/railway-opendata',
-    ctaLabel: 'Read Thesis',
+    ctaLabel: 'View on GitHub',
     icon: '/images/railway.png'
   },
   {
@@ -65,70 +65,78 @@ export const projects = [
 ]
 
 export const highlights = [
-  { label: 'Backend', value: 'Python, Django, Node.js, REST APIs' },
-  { label: 'Frontend', value: 'React, Vue, TypeScript' },
-  { label: 'Cloud', value: 'AWS, Docker, CI/CD' },
-  { label: 'Stack', value: 'PostgreSQL, MongoDB, OAuth/JWT' }
+  { label: 'Backend', value: 'Python, Django, FastAPI, NestJS' },
+  { label: 'Frontend & Mobile', value: 'React, React Native, TypeScript' },
+  { label: 'Cloud', value: 'AWS, GCP, Docker, GitHub Actions' },
+  { label: 'Data & APIs', value: 'PostgreSQL, REST, GraphQL, OAuth/JWT' }
 ]
 
 export const skillGroups = [
   {
     title: 'Programming Languages',
-    summary: 'Services, APIs, authentication, and data flow.',
-    items: ['Python', 'JavaScript', 'TypeScript', 'PHP', 'SQL', 'C++']
+    summary: 'Services, APIs, data processing and app code.',
+    items: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'C++']
   },
   {
     title: 'Frameworks & Libraries',
-    summary: 'Interfaces, responsive layouts, and user-facing work.',
-    items: ['Django','React','Express.js', 'Next.js', 'Laravel',  'Bootstrap', 'RESTful APIs', 'JWT', 'GraphQL']
+    summary: 'Backend services, web interfaces and mobile apps.',
+    items: ['Django', 'FastAPI', 'NestJS', 'Node.js', 'Express.js', 'React', 'React Native', 'Next.js', 'Redux Toolkit', 'Apollo Client', 'REST APIs', 'GraphQL', 'OAuth/JWT']
   },
   {
     title: 'Cloud & DevOps',
-    summary: 'Deployment, containers, and production workflows.',
-    items: ['Git', 'Docker', 'CI/CD', 'nginx', 'GCP','AWS', 'Kubernetes']
+    summary: 'Deployment, containers and production workflows.',
+    items: ['Docker', 'GitHub Actions', 'CI/CD', 'Nginx', 'Kubernetes', 'AWS', 'GCP', 'Git']
   },
   {
-    title: 'Databases & Systems',
-    summary: 'Databases and system-level application work.',
-    items: ['PostgreSQL', 'MongoDB', 'Redis']
+    title: 'Databases',
+    summary: 'Relational and document databases.',
+    items: ['PostgreSQL', 'MySQL', 'MongoDB']
   }
 ]
 
 export const experience = [
   {
-    role: 'Full Stack Engineer',
+    role: 'Full Stack Developer',
     company: 'PlusYar Co.',
-    period: 'Apr 2025 - Current',
-    location: 'Remote - Toronto, Ontario, Canada',
-    summary: 'At PlusYar as a Full Stack Engineer, the focus has expanded from backend development to building end-to-end features across both frontend and backend for a social connection platform designed to help users find their “plus one” for events based on shared interests. Following a strong impact in backend engineering, the role now includes developing scalable APIs with Node.js and TypeScript, as well as contributing to frontend functionality with React to create smoother and more engaging user experiences.',
-    icon : '/images/image.png'
-},
-  {
-    role: 'Master’s Thesis Project',
-    company: 'Politecnico di Torino',
-    period: 'Oct 2025 - Mar 2026',
-    location: 'Turin, Italy',
-    summary: 'I developed interactive visualizations to allow non-technical users to easily explore service delays and station patterns through intuitive dashboards. This expanded improved public access to vital transportation information. I collaborated with cross-functional teams to ensure that user feedback integrated into the platform’s design effectively. Ultimately, this approach led to a 40% increase in user engagement within the first month of launch.',
-    icon : '/images/POLITO2.png'
+    period: 'Jan 2026 - Oct 2026',
+    location: 'Remote - Toronto, Canada',
+    summary: 'Built features across the NestJS/GraphQL backend and the TypeScript/React Native app of a social events platform, including Communities end to end and real-time chat over WebSocket subscriptions. Implemented Google and Apple Sign-In with JWT refresh tokens, certificate pinning, input sanitisation and a GDPR data-request module. Rebuilt the AWS production environment, handled Firebase and Play signing on GCP, and shipped Android and iOS releases.',
+    icon: '/images/image.png'
   },
   {
-    role: 'Backend Developer',
+    role: 'Backend Developer (Python/Django)',
     company: 'BlueBeeTech S.r.l.',
     period: 'Jul 2025 - Mar 2026',
     location: 'Hybrid - Turin, Italy',
-    summary: 'As a Back End Developer at BlueBeeTech s.r.l., I designed and developed a cloud-native CRM platform serving thousands of users. I implemented Python and Django to build reliable systems that scale to support 5,000+ users. I built robust RESTful APIs, improving data exchange efficiency by 30%. I managed complex PostgreSQL schemas and reduced query response times by 25%. I also implemented JWT authentication to strengthen application security and protect against vulnerabilities. Working closely with cross-functional teams in an Agile environment, I Facilitated optimize performance while maintaining high code quality through thorough code reviews.',
-    icon : '/images/BBT.png'
+    summary: 'Built and maintained Django backends and REST APIs for two production SaaS platforms: menu&U (restaurant QR ordering and bookings) and ISCC Tech (credit-management CRM for customer files, complaints and legal cases). Evolved PostgreSQL models, migrations, DRF serializers and business logic, fixed production bugs, shipped features on real client data, and mentored an intern through code reviews.',
+    icon: '/images/BBT.png'
+  },
+  {
+    role: 'Backend Developer',
+    company: 'PlusYar Co.',
+    period: 'Apr 2025 - Dec 2025',
+    location: 'Remote - Toronto, Canada',
+    summary: 'Built NestJS/GraphQL services and TypeORM migrations for group chat, media, events and Google Sign-In, plus S3 uploads with an AWS Lambda image-processing function.',
+    icon: '/images/image.png'
+  },
+  {
+    role: "Master's Thesis Project",
+    company: 'Politecnico di Torino',
+    period: 'Oct 2025 - Mar 2026',
+    location: 'Turin, Italy',
+    summary: 'Built a web app that makes Italian railway open data usable for citizens: a FastAPI REST API for delays, stations and routes, a React/Leaflet frontend with maps and charts, OpenStreetMap geocoding to clean station data, and Docker/Nginx deployment with images published to Docker Hub by GitHub Actions.',
+    icon: '/images/POLITO2.png'
   },
   {
     role: 'Backend Developer - Internship',
     company: 'VSABT Co.',
     period: 'Aug 2024 - Dec 2024',
-    location: 'Remote - Edinburg, United Kingdom',
-    summary: 'As a Backend Developer Intern at VSABT in Edinburgh, I developed scalable server-side solutions using Laravel and PHP. This role involved designing RESTful APIs that allowed for smooth integration with front-end components. Achievements included enhancing application performance by 30% through optimized code practices. Collaborating closely with the team Facilitated identify bottlenecks in the system; this teamwork led to a notable 20% increase in operational efficiency. Additionally, optimizing database interactions played a crucial role in reducing data retrieval times by 15%, ensuring users had a swift experience. The experience solidified skills in backend development while contributing meaningfully to project goals.',
-    icon : '/images/VSABT.png'
+    location: 'Remote - Edinburgh, United Kingdom',
+    summary: 'Developed server-side features with Laravel and PHP, designing RESTful APIs that integrated with the front-end and working with the team to find and fix performance bottlenecks and optimise database interactions.',
+    icon: '/images/VSABT.png'
   }
 ]
 
 export const skills = [
-  'Python', 'Django', 'Node.js', 'TypeScript', 'React', 'Vue', 'AWS', 'Docker', 'PostgreSQL', 'MongoDB', 'REST APIs', 'OAuth/JWT', 'Git', 'CI/CD'
+  'Python', 'Django', 'FastAPI', 'NestJS', 'TypeScript', 'React', 'React Native', 'AWS', 'GCP', 'Docker', 'PostgreSQL', 'MongoDB', 'REST APIs', 'GraphQL', 'OAuth/JWT', 'Git', 'CI/CD'
 ]

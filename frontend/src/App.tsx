@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { experience, highlights, projects, skillGroups, skills } from './data/projects'
 import profilePhoto from './data/alinhi75-profile.jpg'
 
-const cvUrl = new URL('./data/Ali Noohi - CV - ND.pdf', import.meta.url).href
+const cvUrl = new URL('./data/AliNoohi_CV.pdf', import.meta.url).href
 
 export default function App() {
   const [showContactModal, setShowContactModal] = useState(false)
@@ -23,14 +23,13 @@ export default function App() {
       <main>
         <section className="hero" id="hero">
           <div className="hero-copy">
-            <p className="eyebrow">Software Engineer Portfolio</p>
+            <p className="eyebrow">Software Engineer · Enschede, Netherlands</p>
             <h1>Ali Noohi</h1>
             <p className="lede">
-                Backend and Full-Stack Developer with experience building scalable applications across
-                fintech, SaaS, and event platforms. Created and maintained OAuth/JWT-based
-                authentication, resulting in 30% fewer auth-related errors. Led development of core app
-                features supporting 10,000+ users. Holds a Master of Science degree in Software
-                Engineering from Politecnico Di Torino
+              Software engineer across backend, full-stack and mobile: Python/Django, FastAPI,
+              TypeScript/React Native, PostgreSQL, Docker and CI/CD on AWS and GCP. M.Sc. in Computer
+              Engineering (Software Engineering) from Politecnico di Torino. Based in Enschede and
+              available to start right away.
             </p>
 
             <div className="hero-actions">
@@ -51,11 +50,11 @@ export default function App() {
 
           <aside className="hero-panel" aria-label="portfolio summary">
             <div className="panel-card panel-glow">
-              <p className="panel-label">Current focus</p>
-              <h2>Shipping backend-first products with strong frontend polish.</h2>
+              <p className="panel-label">Open to work</p>
+              <h2>Looking for a backend or full-stack role in the Netherlands.</h2>
               <p>
-                I build production systems with Python, Django, Node.js, and TypeScript, then pair them with React interfaces,
-                reliable cloud deployment, and practical product thinking.
+                I like owning work from development and integrations through release and production support.
+                Based in Enschede, open to on-site, hybrid or relocation.
               </p>
             </div>
 
@@ -84,13 +83,17 @@ export default function App() {
             </p>
             <p>
               I graduated from Politecnico di Torino with a Master’s in Computer Engineering and have
-              built experience across backend development, scalable software architecture, and practical
-              full-stack delivery using Python, Django, Node.js, TypeScript, React, and DevOps tools.
+              built experience across backend development and full-stack delivery using Python, Django,
+              FastAPI, NestJS, TypeScript, React, React Native and DevOps tools.
             </p>
             <p>
-              At BlueBeeTech, I helped build a cloud-native CRM platform for thousands of users. At PlusYar,
-              I’ve been working on backend infrastructure for a social connection platform. My thesis also
-              focused on turning railway open data into something citizens could actually use.
+              At BlueBeeTech in Turin, I worked on Django backends for two production SaaS platforms. At
+              PlusYar, I worked across the backend and the React Native app of a social events platform,
+              from new features to App Store and Google Play releases. My thesis turned Italian railway
+              open data into a web app that citizens can actually use.
+            </p>
+            <p>
+              I now live in Enschede, Netherlands, and I’m looking for my next software engineering role.
             </p>
           </div>
         </section>
@@ -177,7 +180,7 @@ export default function App() {
             <p className="section-label">Resume</p>
             <h2>CV snapshot</h2>
             <p className="resume-copy">
-                For a detailed overview of my experience, skills, and projects, please check out my CV. It includes comprehensive information about my background and accomplishments in software engineering.                
+                My CV has the full overview of my experience, projects, education and skills.
             </p>
           </div>
           <div className="resume-card">
@@ -190,7 +193,7 @@ export default function App() {
           <div>
             <p className="section-label">Contact</p>
             <h2>Let’s build something good</h2>
-            <p className="contact-copy">Open to software engineering roles, product work, and collaborations.</p>
+            <p className="contact-copy">Open to software engineering roles in the Netherlands. Available immediately.</p>
           </div>
           <div className="contact-links">
             <a href="mailto:alinoohi11@gmail.com">Email</a>

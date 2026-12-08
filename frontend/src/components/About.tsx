@@ -1,6 +1,6 @@
 import React from 'react'
 
-const cvUrl = new URL('../data/Ali Noohi - CV - ND.pdf', import.meta.url).href
+const cvUrl = new URL('../data/AliNoohi_CV.pdf', import.meta.url).href
 
 export default function About() {
   return (
